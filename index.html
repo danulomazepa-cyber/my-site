@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>multi link</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            background-color: #000;
+            background-image: url('фото.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            font-family: sans-serif;
+        }
+
+        h1 {
+            color: white;
+            margin-bottom: 24px;
+            font-size: 28px;
+            letter-spacing: 2px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            width: 300px;
+        }
+
+        .grid a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            height: 120px;
+            background-color: rgba(255, 255, 255, 0.12);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            color: white;
+            text-decoration: none;
+            border-radius: 14px;
+            font-size: 18px;
+            font-weight: 500;
+            transition: background-color 0.2s, transform 0.2s;
+        }
+
+        .grid a:hover {
+            background-color: rgba(255, 255, 255, 0.28);
+            transform: scale(1.04);
+        }
+    </style>
+</head>
+<body>
+
+    <img src="icon.png" alt="icon" class="icon">
+
+    <h1>multi link</h1>
+
+    <div class="grid">
+        <a href="https://google.com" target="_blank">Google</a>
+        <a href="https://www.youtube.com/@Xslond" target="_blank">YouTube</a>
+        <a href="https://discord.com/channels/@me">discord</a>
+        <a href="https://www.tiktok.com/@1lafixs?is_from_webapp=1&sender_device=pc" target="_blank">TikTok</a>
+    </div>
+
+</body>
+</html>
